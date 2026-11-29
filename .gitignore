@@ -17,3 +17,32 @@ __pycache__/
 
 # Windows
 *.bat
+
+# Claude Code / AI & secrets
+.claude/
+.audit-key
+*.credentials.json
+.env
+.env.*
+
+# Documents & spreadsheets
+*.xlsx
+*.xls
+*.docx
+*.doc
+*.pdf
+*.hwp
+*.hwpx
+
+# Databases & binaries
+*.db
+*.mdb
+*.accdb
+*.sqlite
+*.sqlite3
+*.exe
+*.pdb
+
+# Equipment captures & icons
+*.bmp
+*.ico
